@@ -19,7 +19,7 @@ def predict_result(age, experience):
 
 
 def main():
-    name = "Alex"
+    name = "Kirill"
 
     ages = [20, 25, 30, 35, 40]
 
@@ -30,7 +30,7 @@ def main():
 
     prediction = predict_result(age=30, experience=5)
     print(f"Prediction: {prediction}")
-
+    print('lalala')
 
 if __name__ == "__main__":
     main()
