@@ -30,7 +30,6 @@ def main():
 
     prediction = predict_result(age=30, experience=5)
     print(f"Prediction: {prediction}")
-    print('lalala')
-    print ("hahaha")
+
 if __name__ == "__main__":
     main()
