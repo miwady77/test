@@ -31,5 +31,6 @@ def main():
     prediction = predict_result(age=30, experience=5)
     print(f"Prediction: {prediction}")
 
+    print("Kiruha boss")
 if __name__ == "__main__":
     main()
